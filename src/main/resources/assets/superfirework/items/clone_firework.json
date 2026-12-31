@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "superfirework:item/clone_firework"
+  }
+}

@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "[54,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "superfirework"
+version = "${version}"
+displayName = "SuperFirework"
+authors = "XiaoYu233"
+description = '''
+
+'''
+
+[[dependencies.superfirework]]
+modId = "forge"
+mandatory = true
+versionRange = "[54,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.superfirework]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.21.4,1.21.5)"
+ordering = "NONE"
+side = "BOTH"
